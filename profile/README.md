@@ -1,8 +1,10 @@
 # Location intelligence to build intelligent tech
 
-TomTom transforms billions of real-world movements and data points into a location intelligence infrastructure for people, businesses and AI systems operating in the physical world. Built on our fresh and accurate data, we create a machine-readable, AI-ready view of the world that gives applications, models and autonomous systems the context to understand their surroundings and make confident decisions that are grounded in reality. 
+TomTom interprets global mobility, transforming billions of real-world movements into location intelligence that grounds AI in reality. It gives people, machines and agentic systems the context to understand the world, make safe decisions and act with confidence.
 
-**Built for builders, our APIs, SDKs, MCP servers and agent-ready tools** help developers integrate real-time maps, traffic and location intelligence into AI agents, machine learning workflows, geospatial analytics and location-aware applications. From mobility and logistics to insurance, automotive and the public sector, our data and developer platform help you bring location intelligence into production faster, build smarter solutions and be ready for what’s next.
+Builders and developers use TomTom’s technology to create machine learning workflows, geospatial analytics and location-aware applications across automotive, insurtech, public sector, on-demand and logistics. With TomTom, innovators can bring location intelligence into production faster, build smarter and be ready for what’s next.
+
+Headquartered in Amsterdam, with over 3,000 employees around the globe and more than three decades of technology expertise, TomTom provides the location intelligence that moves the world.
 
 ### Start building in minutes
 
@@ -11,6 +13,8 @@ TomTom transforms billions of real-world movements and data points into a locati
 🔑 Get a free API key at [My.TomTom.com](https://my.tomtom.com/)
 
 🧪 Try any API without writing code in the [API Explorer](https://docs.tomtom.com/api-explorer-index/documentation/product-information/introduction)
+
+🗺️ See live demos and their code in the [Demo Hub](https://www.tomtom.com/demo-hub/)
 
 ### Contribute
 
